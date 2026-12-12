@@ -6,4 +6,3 @@ print(name[0])
 
 print(address)
 print(age)
-
